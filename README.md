@@ -26,4 +26,24 @@ Objective 04 uses the same feasible set. Fastest, Low Pollution, and Low Emissio
 - `python -m uvicorn app:api --host 127.0.0.1 --port 8000` serves the site and API together.
 - At `/docs`, the additional endpoints for the new pages are `POST /api/v1/optimize/constrained` and `POST /api/v1/recommendations`. The older three-objective API endpoints remain available.
 
-The forecasting benchmark uses 3,500 held-out synthetic hours for one-hour predictions with target-hour weather supplied. The multi-hour demo recursively uses prior predictions. The website uses simulated environmental and traffic data and a small fixed demo network. It has no live metropolitan routing, cloud deployment, authentication, or production-scale path search.
+The forecasting benchmark uses 3,500 held-out synthetic hours for one-hour predictions with target-hour weather supplied. The multi-hour demo recursively uses prior predictions. The capstone demonstration pages use simulated environmental and traffic data and a small fixed network.
+
+## Live Delhi NCR routing
+
+Run the FastAPI server and open [Live Delhi NCR](http://127.0.0.1:8000/site/live.html). Choose landmarks or enter coordinates, set the maximum time and distance detours, and select **Compare routes**. Each comparison requests routes for a trip departing now. The API is `POST /api/v1/live/routes` in [Swagger](http://127.0.0.1:8000/docs). The supported coordinates fall inside an approximate Delhi NCR bounding rectangle (27.0–30.4° N, 75.7–79.1° E).
+
+The keyless default uses the public OSRM server and its OpenStreetMap driving profile. For live traffic-aware travel times, set `TOMTOM_API_KEY` in the server environment before starting it. In Windows PowerShell, enter the key for the current terminal and then run the server.
+
+```powershell
+$env:TOMTOM_API_KEY = "YOUR_TOMTOM_KEY"
+.\.venv\Scripts\python.exe -m uvicorn app:api --host 127.0.0.1 --port 8000
+```
+
+The public OSRM server is intended for testing. For heavier use, set `ECOROUTE_OSRM_URL` to a hosted OSRM instance or configure TomTom. Route coordinates go to the selected routing service. Approximate route-corridor grid points go to Open-Meteo. The map loads OpenStreetMap tiles.
+
+### How forecasts affect routing
+
+- [CAMS global via Open-Meteo](https://open-meteo.com/en/docs/air-quality-api) provides hourly PM2.5, PM10 and 550 nm aerosol optical depth (AOD). CAMS assimilates [VIIRS satellite AOD observations](https://atmosphere.copernicus.eu/viirs-aod-observations-assimilated-cams). It supplies an hourly model field at about 45 km over Delhi, so the rankings can miss pollution differences between nearby streets.
+- The [ECMWF IFS weather forecast](https://open-meteo.com/en/docs/ecmwf-api) provides hourly planetary boundary layer height in metres. For each sampled grid point, the planner computes `AOD / max(PBL height, 100 m)`. The median ratio of CAMS PM2.5 to that proxy across at least six valid prior hourly pairs scales the proxy to PM2.5 units. A 75% CAMS and 25% scaled-proxy blend limits the adjustment to ±12.5%. Missing AOD, PBL or sufficient history leaves the baseline PM2.5 in use for that part of the trip. PM10 remains the unadjusted CAMS forecast.
+- The planner allocates travel time along the geometry in proportion to distance and sums `PM2.5 × minutes` over the forecast hours encountered. It compares the routing service's alternatives and minimizes that exposure inside the detour limits relative to the fastest candidate. The route table reports the share of trip time that used the AOD/PBL adjustment. Tailpipe CO₂ uses the existing vehicle factors and route distance.
+- The AOD/PBL blend is experimental. Its accuracy and whether it improves on the baseline require backtesting against independent Delhi NCR ground monitors. The live planner uses these provider forecasts directly. The XGBoost demo continues to use its synthetic training data.

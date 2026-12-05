@@ -28,11 +28,15 @@ def describe(route, baseline):
         **route,
         "extra_minutes": route["minutes"] - baseline["minutes"],
         "extra_distance_km": route["distance_km"] - baseline["distance_km"],
-        "exposure_saved_pct": 100 * (1 - route["pm25_exposure"] / baseline["pm25_exposure"]),
+        "exposure_saved_pct": (100 * (1 - route["pm25_exposure"] / baseline["pm25_exposure"])
+                              if baseline["pm25_exposure"] else None),
     }
 
 def shortlist(origin, destination, hour, vehicle, time_detour_pct, distance_detour_pct):
     routes = alternatives(origin, destination, hour, vehicle)
+    return shortlist_candidates(routes, time_detour_pct, distance_detour_pct)
+
+def shortlist_candidates(routes, time_detour_pct, distance_detour_pct):
     fastest = min(routes, key=lambda r: (r["minutes"], r["pm25_exposure"], r["distance_km"]))
     limits = {
         "minutes": fastest["minutes"] * (1 + time_detour_pct / 100),
@@ -54,8 +58,13 @@ def constrained(origin, destination, hour, vehicle, time_detour_pct, distance_de
             "frontier": [describe(route, fastest) for route in frontier]}
 
 def recommend(origin, destination, hour, vehicle, time_detour_pct, distance_detour_pct, weights):
-    routes, fastest, limits, feasible = shortlist(origin, destination, hour, vehicle,
-                                                   time_detour_pct, distance_detour_pct)
+    return recommend_candidates(alternatives(origin, destination, hour, vehicle), vehicle,
+                                time_detour_pct, distance_detour_pct, weights)
+
+def recommend_candidates(candidates, vehicle, time_detour_pct, distance_detour_pct, weights):
+    routes, fastest, limits, feasible = shortlist_candidates(
+        candidates, time_detour_pct, distance_detour_pct
+    )
     # Normalize against all feasible candidates so unlike units can be combined.
     low = {key: min(r[key] for r in feasible) for key in CRITERIA}
     high = {key: max(r[key] for r in feasible) for key in CRITERIA}
