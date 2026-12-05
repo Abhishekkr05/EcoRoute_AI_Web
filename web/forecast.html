@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#132c28">
+<title>Forecast · EcoRoute AI</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body data-page="forecast">
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="navwrap"><a href="index.html" class="brand"><span class="mark" aria-hidden="true">→</span>EcoRoute<span> AI</span></a><nav aria-label="Main navigation"><a href="index.html">Overview</a><a href="forecast.html" aria-current="page">Forecast</a><a href="integration.html">Data integration</a><a href="optimizer.html">Route optimizer</a><a href="recommend.html">Recommendations</a></nav></div></header>
+<main id="content">
+<section class="hero "><div class="hero-copy">
+<p class="eyebrow">OBJECTIVE 01 / FORECASTING</p><h1>See the air ahead.</h1><p class="lead">Explore XGBoost predictions for PM2.5 and PM10 across 24 hours of the simulated Delhi scenario.</p></div></section>
+<div class="mode"><span></span> Delhi demo network · Simulated environmental and traffic data · India Standard Time</div>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+<form id="controls" class="controls card"><label>Forecast location<select name="station"><option value="">Delhi demo background</option><option value="North Hub">North Hub</option><option value="Expressway">Expressway</option><option value="CBD">CBD</option><option value="Sanctuary">Sanctuary</option><option value="South Hub">South Hub</option></select></label><label>Look ahead<select name="hours"><option value="24">24 hours</option><option value="12">12 hours</option><option value="6">6 hours</option><option value="1">1 hour</option></select></label><button type="submit" class="primary">Update results <span aria-hidden="true">→</span></button></form><section id="forecast-stats" class="stats" aria-label="Prediction preview"></section><section class="card canvas-card"><h2>Particulate forecast</h2><p class="sub">Concentrations in µg/m³. Timestamps use India Standard Time.</p><canvas id="forecast-chart" role="img" aria-label="Particulate forecast"></canvas></section><details class="card disclosure"><summary>Hourly predictions</summary><div id="forecast-table"></div></details><section class="card pad"><h2>One-hour model evaluation</h2><p class="sub">Held-out synthetic observations with target-hour weather supplied. Lower MAE and RMSE indicate smaller errors.</p><div id="metrics"></div></section>
+</main>
+<footer><div><strong>EcoRoute AI</strong><span>Capstone project · Objectives 01–04</span></div><a href="/docs">API documentation →</a></footer>
+</body></html>

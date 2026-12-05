@@ -1,0 +1,2721 @@
+{
+  "constrained_trip": {
+    "limits": {
+      "minutes": 27.89931143019123,
+      "distance_km": 28.600779831864607
+    },
+    "candidate_count": 11,
+    "eligible_count": 3,
+    "fastest": {
+      "path": [
+        "North Hub",
+        "Expressway",
+        "South Interchange",
+        "South Hub"
+      ],
+      "segments": [
+        {
+          "road": "highway",
+          "start": [
+            28.76,
+            77.21
+          ],
+          "end": [
+            28.71,
+            77.24
+          ],
+          "distance_km": 6.596363582687128,
+          "minutes": 5.285547742537763,
+          "free_flow_minutes": 5.074125832836252,
+          "speed_kmh": 74.88,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 883.6853073657359,
+          "pm10_exposure": 1573.2083836932663,
+          "pm25_dose_ug": 4.771900659774974,
+          "co2_kg": 0.9564727194896336,
+          "particle_band": "Very unhealthy",
+          "pm25": 167.18897461731183,
+          "pm10": 297.64339673487046,
+          "temperature": 12.14148144721298,
+          "humidity": 71.988299726842,
+          "wind": 10.447531245271769,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "highway",
+          "start": [
+            28.71,
+            77.24
+          ],
+          "end": [
+            28.61,
+            77.24
+          ],
+          "distance_km": 11.675467297678683,
+          "minutes": 9.355342385960483,
+          "free_flow_minutes": 8.981128690522064,
+          "speed_kmh": 74.88,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 1556.8885334460708,
+          "pm10_exposure": 2771.6994645918253,
+          "pm25_dose_ug": 8.407198080608783,
+          "co2_kg": 1.6929427581634091,
+          "particle_band": "Very unhealthy",
+          "pm25": 166.41705554063802,
+          "pm10": 296.26916367607254,
+          "temperature": 12.126475501427237,
+          "humidity": 72.01330963648492,
+          "wind": 10.609802577552678,
+          "rain": 0.0,
+          "direction": 58.52839021991388
+        },
+        {
+          "road": "highway",
+          "start": [
+            28.61,
+            77.24
+          ],
+          "end": [
+            28.56,
+            77.21
+          ],
+          "distance_km": 6.598412451690369,
+          "minutes": 5.287189464495489,
+          "free_flow_minutes": 5.075701885915668,
+          "speed_kmh": 74.88,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 874.9080618501368,
+          "pm10_exposure": 1557.5824180743093,
+          "pm25_dose_ug": 4.724503533990739,
+          "co2_kg": 0.9567698054951036,
+          "particle_band": "Very unhealthy",
+          "pm25": 165.47696422178845,
+          "pm10": 294.5955367277416,
+          "temperature": 12.10820032234358,
+          "humidity": 72.04376826829102,
+          "wind": 10.642359346719935,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        }
+      ],
+      "distance_km": 24.87024333205618,
+      "minutes": 19.928079592993736,
+      "free_flow_minutes": 19.130956409273985,
+      "pm25_exposure": 3315.4819026619434,
+      "pm10_exposure": 5902.490266359401,
+      "pm25_dose_ug": 17.903602274374496,
+      "co2_kg": 3.6061852831481462,
+      "extra_minutes": 0.0,
+      "extra_distance_km": 0.0,
+      "exposure_saved_pct": 0.0
+    },
+    "selected": {
+      "path": [
+        "North Hub",
+        "Midtown",
+        "Forest Gate",
+        "Sanctuary",
+        "Park Avenue",
+        "South Hub"
+      ],
+      "segments": [
+        {
+          "road": "greenway",
+          "start": [
+            28.76,
+            77.21
+          ],
+          "end": [
+            28.728,
+            77.18
+          ],
+          "distance_km": 5.0666292156529025,
+          "minutes": 4.947880093411038,
+          "free_flow_minutes": 4.749964889674596,
+          "speed_kmh": 61.44,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 385.70547235163764,
+          "pm10_exposure": 730.0436242488165,
+          "pm25_dose_ug": 2.082809550698843,
+          "co2_kg": 0.734661236269671,
+          "particle_band": "Unhealthy",
+          "pm25": 77.95368219720432,
+          "pm10": 147.54674940910482,
+          "temperature": 12.059933236306785,
+          "humidity": 72.12421341168566,
+          "wind": 10.70521562098021,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "greenway",
+          "start": [
+            28.728,
+            77.18
+          ],
+          "end": [
+            28.69,
+            77.165
+          ],
+          "distance_km": 4.918624503363479,
+          "minutes": 4.803344241565897,
+          "free_flow_minutes": 4.611210471903262,
+          "speed_kmh": 61.44,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 368.05926803454497,
+          "pm10_exposure": 696.6437897187509,
+          "pm25_dose_ug": 1.9875200473865429,
+          "co2_kg": 0.7132005529877045,
+          "particle_band": "Unhealthy",
+          "pm25": 76.62562779688618,
+          "pm10": 145.03307584959683,
+          "temperature": 12.005952026302234,
+          "humidity": 72.21418209502659,
+          "wind": 11.015332546809177,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "greenway",
+          "start": [
+            28.69,
+            77.165
+          ],
+          "end": [
+            28.642,
+            77.16
+          ],
+          "distance_km": 5.8955640522632216,
+          "minutes": 5.757386769788303,
+          "free_flow_minutes": 5.52709129899677,
+          "speed_kmh": 61.44,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 388.4052157844963,
+          "pm10_exposure": 735.1535607717526,
+          "pm25_dose_ug": 2.0973881652362802,
+          "co2_kg": 0.8548567875781671,
+          "particle_band": "Unhealthy",
+          "pm25": 67.46206765587469,
+          "pm10": 127.6887570988711,
+          "temperature": 11.633482295963796,
+          "humidity": 72.83496497892398,
+          "wind": 12.520173997951826,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "greenway",
+          "start": [
+            28.642,
+            77.16
+          ],
+          "end": [
+            28.596,
+            77.18
+          ],
+          "distance_km": 6.022330374920666,
+          "minutes": 5.881182006758463,
+          "free_flow_minutes": 5.645934726488124,
+          "speed_kmh": 61.44,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 419.65142428719,
+          "pm10_exposure": 794.294788818796,
+          "pm25_dose_ug": 2.266117691150826,
+          "co2_kg": 0.8732379043634966,
+          "particle_band": "Unhealthy",
+          "pm25": 71.35494596238311,
+          "pm10": 135.05699839012263,
+          "temperature": 11.791715483802676,
+          "humidity": 72.57124299919252,
+          "wind": 11.932469447855167,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "greenway",
+          "start": [
+            28.596,
+            77.18
+          ],
+          "end": [
+            28.56,
+            77.21
+          ],
+          "distance_km": 5.456455780045697,
+          "minutes": 5.328570097700877,
+          "free_flow_minutes": 5.115427293792841,
+          "speed_kmh": 61.44,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 405.6297883036316,
+          "pm10_exposure": 767.7553521628331,
+          "pm25_dose_ug": 2.1904008568396107,
+          "co2_kg": 0.7911860881066262,
+          "particle_band": "Unhealthy",
+          "pm25": 76.12357177747349,
+          "pm10": 144.0828098506384,
+          "temperature": 11.98554503739314,
+          "humidity": 72.2481937432084,
+          "wind": 11.04245645794419,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        }
+      ],
+      "distance_km": 27.359603926245967,
+      "minutes": 26.718363209224577,
+      "free_flow_minutes": 25.649628680855592,
+      "pm25_exposure": 1967.4511687615004,
+      "pm10_exposure": 3723.891115720949,
+      "pm25_dose_ug": 10.624236311312103,
+      "co2_kg": 3.9671425693056652,
+      "extra_minutes": 6.790283616230841,
+      "extra_distance_km": 2.4893605941897867,
+      "exposure_saved_pct": 40.65866662756121
+    },
+    "frontier": [
+      {
+        "path": [
+          "North Hub",
+          "Expressway",
+          "South Interchange",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "highway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.71,
+              77.24
+            ],
+            "distance_km": 6.596363582687128,
+            "minutes": 5.285547742537763,
+            "free_flow_minutes": 5.074125832836252,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 883.6853073657359,
+            "pm10_exposure": 1573.2083836932663,
+            "pm25_dose_ug": 4.771900659774974,
+            "co2_kg": 0.9564727194896336,
+            "particle_band": "Very unhealthy",
+            "pm25": 167.18897461731183,
+            "pm10": 297.64339673487046,
+            "temperature": 12.14148144721298,
+            "humidity": 71.988299726842,
+            "wind": 10.447531245271769,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.71,
+              77.24
+            ],
+            "end": [
+              28.61,
+              77.24
+            ],
+            "distance_km": 11.675467297678683,
+            "minutes": 9.355342385960483,
+            "free_flow_minutes": 8.981128690522064,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 1556.8885334460708,
+            "pm10_exposure": 2771.6994645918253,
+            "pm25_dose_ug": 8.407198080608783,
+            "co2_kg": 1.6929427581634091,
+            "particle_band": "Very unhealthy",
+            "pm25": 166.41705554063802,
+            "pm10": 296.26916367607254,
+            "temperature": 12.126475501427237,
+            "humidity": 72.01330963648492,
+            "wind": 10.609802577552678,
+            "rain": 0.0,
+            "direction": 58.52839021991388
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.61,
+              77.24
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 6.598412451690369,
+            "minutes": 5.287189464495489,
+            "free_flow_minutes": 5.075701885915668,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 874.9080618501368,
+            "pm10_exposure": 1557.5824180743093,
+            "pm25_dose_ug": 4.724503533990739,
+            "co2_kg": 0.9567698054951036,
+            "particle_band": "Very unhealthy",
+            "pm25": 165.47696422178845,
+            "pm10": 294.5955367277416,
+            "temperature": 12.10820032234358,
+            "humidity": 72.04376826829102,
+            "wind": 10.642359346719935,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 24.87024333205618,
+        "minutes": 19.928079592993736,
+        "free_flow_minutes": 19.130956409273985,
+        "pm25_exposure": 3315.4819026619434,
+        "pm10_exposure": 5902.490266359401,
+        "pm25_dose_ug": 17.903602274374496,
+        "co2_kg": 3.6061852831481462,
+        "extra_minutes": 0.0,
+        "extra_distance_km": 0.0,
+        "exposure_saved_pct": 0.0
+      },
+      {
+        "path": [
+          "North Hub",
+          "Midtown",
+          "Forest Gate",
+          "Sanctuary",
+          "Park Avenue",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "greenway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.728,
+              77.18
+            ],
+            "distance_km": 5.0666292156529025,
+            "minutes": 4.947880093411038,
+            "free_flow_minutes": 4.749964889674596,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 385.70547235163764,
+            "pm10_exposure": 730.0436242488165,
+            "pm25_dose_ug": 2.082809550698843,
+            "co2_kg": 0.734661236269671,
+            "particle_band": "Unhealthy",
+            "pm25": 77.95368219720432,
+            "pm10": 147.54674940910482,
+            "temperature": 12.059933236306785,
+            "humidity": 72.12421341168566,
+            "wind": 10.70521562098021,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.728,
+              77.18
+            ],
+            "end": [
+              28.69,
+              77.165
+            ],
+            "distance_km": 4.918624503363479,
+            "minutes": 4.803344241565897,
+            "free_flow_minutes": 4.611210471903262,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 368.05926803454497,
+            "pm10_exposure": 696.6437897187509,
+            "pm25_dose_ug": 1.9875200473865429,
+            "co2_kg": 0.7132005529877045,
+            "particle_band": "Unhealthy",
+            "pm25": 76.62562779688618,
+            "pm10": 145.03307584959683,
+            "temperature": 12.005952026302234,
+            "humidity": 72.21418209502659,
+            "wind": 11.015332546809177,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.69,
+              77.165
+            ],
+            "end": [
+              28.642,
+              77.16
+            ],
+            "distance_km": 5.8955640522632216,
+            "minutes": 5.757386769788303,
+            "free_flow_minutes": 5.52709129899677,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 388.4052157844963,
+            "pm10_exposure": 735.1535607717526,
+            "pm25_dose_ug": 2.0973881652362802,
+            "co2_kg": 0.8548567875781671,
+            "particle_band": "Unhealthy",
+            "pm25": 67.46206765587469,
+            "pm10": 127.6887570988711,
+            "temperature": 11.633482295963796,
+            "humidity": 72.83496497892398,
+            "wind": 12.520173997951826,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.642,
+              77.16
+            ],
+            "end": [
+              28.596,
+              77.18
+            ],
+            "distance_km": 6.022330374920666,
+            "minutes": 5.881182006758463,
+            "free_flow_minutes": 5.645934726488124,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 419.65142428719,
+            "pm10_exposure": 794.294788818796,
+            "pm25_dose_ug": 2.266117691150826,
+            "co2_kg": 0.8732379043634966,
+            "particle_band": "Unhealthy",
+            "pm25": 71.35494596238311,
+            "pm10": 135.05699839012263,
+            "temperature": 11.791715483802676,
+            "humidity": 72.57124299919252,
+            "wind": 11.932469447855167,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.596,
+              77.18
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 5.456455780045697,
+            "minutes": 5.328570097700877,
+            "free_flow_minutes": 5.115427293792841,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 405.6297883036316,
+            "pm10_exposure": 767.7553521628331,
+            "pm25_dose_ug": 2.1904008568396107,
+            "co2_kg": 0.7911860881066262,
+            "particle_band": "Unhealthy",
+            "pm25": 76.12357177747349,
+            "pm10": 144.0828098506384,
+            "temperature": 11.98554503739314,
+            "humidity": 72.2481937432084,
+            "wind": 11.04245645794419,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 27.359603926245967,
+        "minutes": 26.718363209224577,
+        "free_flow_minutes": 25.649628680855592,
+        "pm25_exposure": 1967.4511687615004,
+        "pm10_exposure": 3723.891115720949,
+        "pm25_dose_ug": 10.624236311312103,
+        "co2_kg": 3.9671425693056652,
+        "extra_minutes": 6.790283616230841,
+        "extra_distance_km": 2.4893605941897867,
+        "exposure_saved_pct": 40.65866662756121
+      }
+    ]
+  },
+  "recommendations": {
+    "limits": {
+      "minutes": 27.89931143019123,
+      "distance_km": 28.600779831864607
+    },
+    "candidate_count": 11,
+    "eligible_count": 3,
+    "weights": {
+      "minutes": 0.34,
+      "pm25_exposure": 0.33,
+      "co2_kg": 0.33
+    },
+    "vehicle": "petrol",
+    "profiles": {
+      "fastest": {
+        "path": [
+          "North Hub",
+          "Expressway",
+          "South Interchange",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "highway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.71,
+              77.24
+            ],
+            "distance_km": 6.596363582687128,
+            "minutes": 5.285547742537763,
+            "free_flow_minutes": 5.074125832836252,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 883.6853073657359,
+            "pm10_exposure": 1573.2083836932663,
+            "pm25_dose_ug": 4.771900659774974,
+            "co2_kg": 0.9564727194896336,
+            "particle_band": "Very unhealthy",
+            "pm25": 167.18897461731183,
+            "pm10": 297.64339673487046,
+            "temperature": 12.14148144721298,
+            "humidity": 71.988299726842,
+            "wind": 10.447531245271769,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.71,
+              77.24
+            ],
+            "end": [
+              28.61,
+              77.24
+            ],
+            "distance_km": 11.675467297678683,
+            "minutes": 9.355342385960483,
+            "free_flow_minutes": 8.981128690522064,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 1556.8885334460708,
+            "pm10_exposure": 2771.6994645918253,
+            "pm25_dose_ug": 8.407198080608783,
+            "co2_kg": 1.6929427581634091,
+            "particle_band": "Very unhealthy",
+            "pm25": 166.41705554063802,
+            "pm10": 296.26916367607254,
+            "temperature": 12.126475501427237,
+            "humidity": 72.01330963648492,
+            "wind": 10.609802577552678,
+            "rain": 0.0,
+            "direction": 58.52839021991388
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.61,
+              77.24
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 6.598412451690369,
+            "minutes": 5.287189464495489,
+            "free_flow_minutes": 5.075701885915668,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 874.9080618501368,
+            "pm10_exposure": 1557.5824180743093,
+            "pm25_dose_ug": 4.724503533990739,
+            "co2_kg": 0.9567698054951036,
+            "particle_band": "Very unhealthy",
+            "pm25": 165.47696422178845,
+            "pm10": 294.5955367277416,
+            "temperature": 12.10820032234358,
+            "humidity": 72.04376826829102,
+            "wind": 10.642359346719935,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 24.87024333205618,
+        "minutes": 19.928079592993736,
+        "free_flow_minutes": 19.130956409273985,
+        "pm25_exposure": 3315.4819026619434,
+        "pm10_exposure": 5902.490266359401,
+        "pm25_dose_ug": 17.903602274374496,
+        "co2_kg": 3.6061852831481462,
+        "extra_minutes": 0.0,
+        "extra_distance_km": 0.0,
+        "exposure_saved_pct": 0.0
+      },
+      "low_pollution": {
+        "path": [
+          "North Hub",
+          "Midtown",
+          "Forest Gate",
+          "Sanctuary",
+          "Park Avenue",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "greenway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.728,
+              77.18
+            ],
+            "distance_km": 5.0666292156529025,
+            "minutes": 4.947880093411038,
+            "free_flow_minutes": 4.749964889674596,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 385.70547235163764,
+            "pm10_exposure": 730.0436242488165,
+            "pm25_dose_ug": 2.082809550698843,
+            "co2_kg": 0.734661236269671,
+            "particle_band": "Unhealthy",
+            "pm25": 77.95368219720432,
+            "pm10": 147.54674940910482,
+            "temperature": 12.059933236306785,
+            "humidity": 72.12421341168566,
+            "wind": 10.70521562098021,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.728,
+              77.18
+            ],
+            "end": [
+              28.69,
+              77.165
+            ],
+            "distance_km": 4.918624503363479,
+            "minutes": 4.803344241565897,
+            "free_flow_minutes": 4.611210471903262,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 368.05926803454497,
+            "pm10_exposure": 696.6437897187509,
+            "pm25_dose_ug": 1.9875200473865429,
+            "co2_kg": 0.7132005529877045,
+            "particle_band": "Unhealthy",
+            "pm25": 76.62562779688618,
+            "pm10": 145.03307584959683,
+            "temperature": 12.005952026302234,
+            "humidity": 72.21418209502659,
+            "wind": 11.015332546809177,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.69,
+              77.165
+            ],
+            "end": [
+              28.642,
+              77.16
+            ],
+            "distance_km": 5.8955640522632216,
+            "minutes": 5.757386769788303,
+            "free_flow_minutes": 5.52709129899677,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 388.4052157844963,
+            "pm10_exposure": 735.1535607717526,
+            "pm25_dose_ug": 2.0973881652362802,
+            "co2_kg": 0.8548567875781671,
+            "particle_band": "Unhealthy",
+            "pm25": 67.46206765587469,
+            "pm10": 127.6887570988711,
+            "temperature": 11.633482295963796,
+            "humidity": 72.83496497892398,
+            "wind": 12.520173997951826,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.642,
+              77.16
+            ],
+            "end": [
+              28.596,
+              77.18
+            ],
+            "distance_km": 6.022330374920666,
+            "minutes": 5.881182006758463,
+            "free_flow_minutes": 5.645934726488124,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 419.65142428719,
+            "pm10_exposure": 794.294788818796,
+            "pm25_dose_ug": 2.266117691150826,
+            "co2_kg": 0.8732379043634966,
+            "particle_band": "Unhealthy",
+            "pm25": 71.35494596238311,
+            "pm10": 135.05699839012263,
+            "temperature": 11.791715483802676,
+            "humidity": 72.57124299919252,
+            "wind": 11.932469447855167,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.596,
+              77.18
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 5.456455780045697,
+            "minutes": 5.328570097700877,
+            "free_flow_minutes": 5.115427293792841,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 405.6297883036316,
+            "pm10_exposure": 767.7553521628331,
+            "pm25_dose_ug": 2.1904008568396107,
+            "co2_kg": 0.7911860881066262,
+            "particle_band": "Unhealthy",
+            "pm25": 76.12357177747349,
+            "pm10": 144.0828098506384,
+            "temperature": 11.98554503739314,
+            "humidity": 72.2481937432084,
+            "wind": 11.04245645794419,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 27.359603926245967,
+        "minutes": 26.718363209224577,
+        "free_flow_minutes": 25.649628680855592,
+        "pm25_exposure": 1967.4511687615004,
+        "pm10_exposure": 3723.891115720949,
+        "pm25_dose_ug": 10.624236311312103,
+        "co2_kg": 3.9671425693056652,
+        "extra_minutes": 6.790283616230841,
+        "extra_distance_km": 2.4893605941897867,
+        "exposure_saved_pct": 40.65866662756121
+      },
+      "low_emission": {
+        "path": [
+          "North Hub",
+          "Expressway",
+          "South Interchange",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "highway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.71,
+              77.24
+            ],
+            "distance_km": 6.596363582687128,
+            "minutes": 5.285547742537763,
+            "free_flow_minutes": 5.074125832836252,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 883.6853073657359,
+            "pm10_exposure": 1573.2083836932663,
+            "pm25_dose_ug": 4.771900659774974,
+            "co2_kg": 0.9564727194896336,
+            "particle_band": "Very unhealthy",
+            "pm25": 167.18897461731183,
+            "pm10": 297.64339673487046,
+            "temperature": 12.14148144721298,
+            "humidity": 71.988299726842,
+            "wind": 10.447531245271769,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.71,
+              77.24
+            ],
+            "end": [
+              28.61,
+              77.24
+            ],
+            "distance_km": 11.675467297678683,
+            "minutes": 9.355342385960483,
+            "free_flow_minutes": 8.981128690522064,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 1556.8885334460708,
+            "pm10_exposure": 2771.6994645918253,
+            "pm25_dose_ug": 8.407198080608783,
+            "co2_kg": 1.6929427581634091,
+            "particle_band": "Very unhealthy",
+            "pm25": 166.41705554063802,
+            "pm10": 296.26916367607254,
+            "temperature": 12.126475501427237,
+            "humidity": 72.01330963648492,
+            "wind": 10.609802577552678,
+            "rain": 0.0,
+            "direction": 58.52839021991388
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.61,
+              77.24
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 6.598412451690369,
+            "minutes": 5.287189464495489,
+            "free_flow_minutes": 5.075701885915668,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 874.9080618501368,
+            "pm10_exposure": 1557.5824180743093,
+            "pm25_dose_ug": 4.724503533990739,
+            "co2_kg": 0.9567698054951036,
+            "particle_band": "Very unhealthy",
+            "pm25": 165.47696422178845,
+            "pm10": 294.5955367277416,
+            "temperature": 12.10820032234358,
+            "humidity": 72.04376826829102,
+            "wind": 10.642359346719935,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 24.87024333205618,
+        "minutes": 19.928079592993736,
+        "free_flow_minutes": 19.130956409273985,
+        "pm25_exposure": 3315.4819026619434,
+        "pm10_exposure": 5902.490266359401,
+        "pm25_dose_ug": 17.903602274374496,
+        "co2_kg": 3.6061852831481462,
+        "extra_minutes": 0.0,
+        "extra_distance_km": 0.0,
+        "exposure_saved_pct": 0.0
+      },
+      "balanced": {
+        "path": [
+          "North Hub",
+          "Expressway",
+          "South Interchange",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "highway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.71,
+              77.24
+            ],
+            "distance_km": 6.596363582687128,
+            "minutes": 5.285547742537763,
+            "free_flow_minutes": 5.074125832836252,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 883.6853073657359,
+            "pm10_exposure": 1573.2083836932663,
+            "pm25_dose_ug": 4.771900659774974,
+            "co2_kg": 0.9564727194896336,
+            "particle_band": "Very unhealthy",
+            "pm25": 167.18897461731183,
+            "pm10": 297.64339673487046,
+            "temperature": 12.14148144721298,
+            "humidity": 71.988299726842,
+            "wind": 10.447531245271769,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.71,
+              77.24
+            ],
+            "end": [
+              28.61,
+              77.24
+            ],
+            "distance_km": 11.675467297678683,
+            "minutes": 9.355342385960483,
+            "free_flow_minutes": 8.981128690522064,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 1556.8885334460708,
+            "pm10_exposure": 2771.6994645918253,
+            "pm25_dose_ug": 8.407198080608783,
+            "co2_kg": 1.6929427581634091,
+            "particle_band": "Very unhealthy",
+            "pm25": 166.41705554063802,
+            "pm10": 296.26916367607254,
+            "temperature": 12.126475501427237,
+            "humidity": 72.01330963648492,
+            "wind": 10.609802577552678,
+            "rain": 0.0,
+            "direction": 58.52839021991388
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.61,
+              77.24
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 6.598412451690369,
+            "minutes": 5.287189464495489,
+            "free_flow_minutes": 5.075701885915668,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 874.9080618501368,
+            "pm10_exposure": 1557.5824180743093,
+            "pm25_dose_ug": 4.724503533990739,
+            "co2_kg": 0.9567698054951036,
+            "particle_band": "Very unhealthy",
+            "pm25": 165.47696422178845,
+            "pm10": 294.5955367277416,
+            "temperature": 12.10820032234358,
+            "humidity": 72.04376826829102,
+            "wind": 10.642359346719935,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 24.87024333205618,
+        "minutes": 19.928079592993736,
+        "free_flow_minutes": 19.130956409273985,
+        "pm25_exposure": 3315.4819026619434,
+        "pm10_exposure": 5902.490266359401,
+        "pm25_dose_ug": 17.903602274374496,
+        "co2_kg": 3.6061852831481462,
+        "extra_minutes": 0.0,
+        "extra_distance_km": 0.0,
+        "exposure_saved_pct": 0.0
+      }
+    },
+    "preferred": {
+      "path": [
+        "North Hub",
+        "Expressway",
+        "South Interchange",
+        "South Hub"
+      ],
+      "segments": [
+        {
+          "road": "highway",
+          "start": [
+            28.76,
+            77.21
+          ],
+          "end": [
+            28.71,
+            77.24
+          ],
+          "distance_km": 6.596363582687128,
+          "minutes": 5.285547742537763,
+          "free_flow_minutes": 5.074125832836252,
+          "speed_kmh": 74.88,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 883.6853073657359,
+          "pm10_exposure": 1573.2083836932663,
+          "pm25_dose_ug": 4.771900659774974,
+          "co2_kg": 0.9564727194896336,
+          "particle_band": "Very unhealthy",
+          "pm25": 167.18897461731183,
+          "pm10": 297.64339673487046,
+          "temperature": 12.14148144721298,
+          "humidity": 71.988299726842,
+          "wind": 10.447531245271769,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "highway",
+          "start": [
+            28.71,
+            77.24
+          ],
+          "end": [
+            28.61,
+            77.24
+          ],
+          "distance_km": 11.675467297678683,
+          "minutes": 9.355342385960483,
+          "free_flow_minutes": 8.981128690522064,
+          "speed_kmh": 74.88,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 1556.8885334460708,
+          "pm10_exposure": 2771.6994645918253,
+          "pm25_dose_ug": 8.407198080608783,
+          "co2_kg": 1.6929427581634091,
+          "particle_band": "Very unhealthy",
+          "pm25": 166.41705554063802,
+          "pm10": 296.26916367607254,
+          "temperature": 12.126475501427237,
+          "humidity": 72.01330963648492,
+          "wind": 10.609802577552678,
+          "rain": 0.0,
+          "direction": 58.52839021991388
+        },
+        {
+          "road": "highway",
+          "start": [
+            28.61,
+            77.24
+          ],
+          "end": [
+            28.56,
+            77.21
+          ],
+          "distance_km": 6.598412451690369,
+          "minutes": 5.287189464495489,
+          "free_flow_minutes": 5.075701885915668,
+          "speed_kmh": 74.88,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 874.9080618501368,
+          "pm10_exposure": 1557.5824180743093,
+          "pm25_dose_ug": 4.724503533990739,
+          "co2_kg": 0.9567698054951036,
+          "particle_band": "Very unhealthy",
+          "pm25": 165.47696422178845,
+          "pm10": 294.5955367277416,
+          "temperature": 12.10820032234358,
+          "humidity": 72.04376826829102,
+          "wind": 10.642359346719935,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        }
+      ],
+      "distance_km": 24.87024333205618,
+      "minutes": 19.928079592993736,
+      "free_flow_minutes": 19.130956409273985,
+      "pm25_exposure": 3315.4819026619434,
+      "pm10_exposure": 5902.490266359401,
+      "pm25_dose_ug": 17.903602274374496,
+      "co2_kg": 3.6061852831481462,
+      "extra_minutes": 0.0,
+      "extra_distance_km": 0.0,
+      "exposure_saved_pct": 0.0,
+      "normalized_cost": 0.33
+    }
+  },
+  "mode": "synthetic_demo",
+  "forecast": [
+    {
+      "hour": 1,
+      "timestamp": "2024-12-30T00:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 134.193603515625,
+      "pm10": 232.8285675048828,
+      "temperature": 11.891362665472291,
+      "humidity": 72.4051643630765,
+      "wind": 11.278968304247021,
+      "direction": 58.528390219913874,
+      "rain": 0.0,
+      "boundary": 150.0
+    },
+    {
+      "hour": 2,
+      "timestamp": "2024-12-30T01:00:00+05:30",
+      "particle_band": "Unhealthy",
+      "pm25": 120.08954620361328,
+      "pm10": 211.84364318847656,
+      "temperature": 10.158150149362553,
+      "humidity": 69.29171819793052,
+      "wind": 12.705248583024332,
+      "direction": 306.64388394795645,
+      "rain": 0.0,
+      "boundary": 150.0
+    },
+    {
+      "hour": 3,
+      "timestamp": "2024-12-30T02:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 161.60597229003906,
+      "pm10": 271.65338134765625,
+      "temperature": 9.6277840716683,
+      "humidity": 78.68803350613905,
+      "wind": 4.136752245244466,
+      "direction": 102.11024563550018,
+      "rain": 0.0,
+      "boundary": 150.0
+    },
+    {
+      "hour": 4,
+      "timestamp": "2024-12-30T03:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 156.3070068359375,
+      "pm10": 263.198486328125,
+      "temperature": 14.546907133262778,
+      "humidity": 88.75805127698175,
+      "wind": 7.779601377213972,
+      "direction": 177.87919055283373,
+      "rain": 0.0,
+      "boundary": 150.0
+    },
+    {
+      "hour": 5,
+      "timestamp": "2024-12-30T04:00:00+05:30",
+      "particle_band": "Unhealthy",
+      "pm25": 119.48519134521484,
+      "pm10": 209.5817413330078,
+      "temperature": 8.806639851376154,
+      "humidity": 78.52565485429504,
+      "wind": 18.347200882442664,
+      "direction": 282.2656539537499,
+      "rain": 0.0,
+      "boundary": 150.0
+    },
+    {
+      "hour": 6,
+      "timestamp": "2024-12-30T05:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 140.25070190429688,
+      "pm10": 231.55941772460938,
+      "temperature": 13.536541830234379,
+      "humidity": 74.74916097752369,
+      "wind": 7.6826035321413855,
+      "direction": 19.99851516591784,
+      "rain": 0.0,
+      "boundary": 156.14514332742027
+    },
+    {
+      "hour": 7,
+      "timestamp": "2024-12-30T06:00:00+05:30",
+      "particle_band": "Unhealthy",
+      "pm25": 116.93108367919922,
+      "pm10": 202.09239196777344,
+      "temperature": 13.786048670338579,
+      "humidity": 78.47904175894948,
+      "wind": 15.839484172699906,
+      "direction": 155.99691986282656,
+      "rain": 0.0,
+      "boundary": 193.4243639409989
+    },
+    {
+      "hour": 8,
+      "timestamp": "2024-12-30T07:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 156.34503173828125,
+      "pm10": 264.043212890625,
+      "temperature": 12.728936672892338,
+      "humidity": 82.1729399615803,
+      "wind": 6.51618401395251,
+      "direction": 241.4432925867886,
+      "rain": 0.0,
+      "boundary": 236.83693582254512
+    },
+    {
+      "hour": 9,
+      "timestamp": "2024-12-30T08:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 143.52781677246094,
+      "pm10": 240.7921142578125,
+      "temperature": 8.833209806413906,
+      "humidity": 92.20916293962357,
+      "wind": 15.832340089202145,
+      "direction": 206.92016123386765,
+      "rain": 0.0,
+      "boundary": 283.42436394099883
+    },
+    {
+      "hour": 10,
+      "timestamp": "2024-12-30T09:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 162.47084045410156,
+      "pm10": 274.375732421875,
+      "temperature": 13.782864640448963,
+      "humidity": 77.55579431207626,
+      "wind": 8.929711793528856,
+      "direction": 146.39154657199032,
+      "rain": 0.0,
+      "boundary": 330.01179205945255
+    },
+    {
+      "hour": 11,
+      "timestamp": "2024-12-30T10:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 170.90444946289062,
+      "pm10": 284.58935546875,
+      "temperature": 13.72663632534203,
+      "humidity": 75.42211953770658,
+      "wind": 7.989557685973711,
+      "direction": 127.0083229717081,
+      "rain": 0.0,
+      "boundary": 373.42436394099883
+    },
+    {
+      "hour": 12,
+      "timestamp": "2024-12-30T11:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 157.9589080810547,
+      "pm10": 268.8850402832031,
+      "temperature": 15.760931042603987,
+      "humidity": 64.69136890429009,
+      "wind": 9.230258201529013,
+      "direction": 28.625350059375485,
+      "rain": 0.0,
+      "boundary": 410.7035845545774
+    },
+    {
+      "hour": 13,
+      "timestamp": "2024-12-30T12:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 170.2364501953125,
+      "pm10": 290.6776428222656,
+      "temperature": 14.423243199693466,
+      "humidity": 81.4787327641813,
+      "wind": 5.829451448619283,
+      "direction": 217.92424373224935,
+      "rain": 0.0,
+      "boundary": 439.3089366221978
+    },
+    {
+      "hour": 14,
+      "timestamp": "2024-12-30T13:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 189.9348907470703,
+      "pm10": 317.00439453125,
+      "temperature": 18.6973671729609,
+      "humidity": 63.37172188995112,
+      "wind": 4.186363756884928,
+      "direction": 20.907168344612046,
+      "rain": 0.0,
+      "boundary": 457.2910126730311
+    },
+    {
+      "hour": 15,
+      "timestamp": "2024-12-30T14:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 163.51300048828125,
+      "pm10": 277.18463134765625,
+      "temperature": 19.554423019101446,
+      "humidity": 62.32152703000691,
+      "wind": 7.5256583968311395,
+      "direction": 187.6848417602289,
+      "rain": 0.0,
+      "boundary": 463.42436394099883
+    },
+    {
+      "hour": 16,
+      "timestamp": "2024-12-30T15:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 127.69888305664062,
+      "pm10": 222.23287963867188,
+      "temperature": 20.060798263856924,
+      "humidity": 71.48348944190613,
+      "wind": 12.70963226175879,
+      "direction": 48.17654593562497,
+      "rain": 0.0,
+      "boundary": 457.2910126730311
+    },
+    {
+      "hour": 17,
+      "timestamp": "2024-12-30T16:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 186.85769653320312,
+      "pm10": 302.28643798828125,
+      "temperature": 16.820095532110248,
+      "humidity": 86.53563945858603,
+      "wind": 3.274322362137511,
+      "direction": 14.379710552102631,
+      "rain": 0.0,
+      "boundary": 439.3089366221978
+    },
+    {
+      "hour": 18,
+      "timestamp": "2024-12-30T17:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 144.93177795410156,
+      "pm10": 249.2419891357422,
+      "temperature": 15.066001070767246,
+      "humidity": 80.77871196094102,
+      "wind": 16.687110795250476,
+      "direction": 175.38405169341397,
+      "rain": 0.0,
+      "boundary": 410.7035845545774
+    },
+    {
+      "hour": 19,
+      "timestamp": "2024-12-30T18:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 169.26707458496094,
+      "pm10": 282.6235656738281,
+      "temperature": 17.2525396174108,
+      "humidity": 71.93491791516486,
+      "wind": 7.97869358842076,
+      "direction": 110.15233801941766,
+      "rain": 0.0,
+      "boundary": 373.42436394099883
+    },
+    {
+      "hour": 20,
+      "timestamp": "2024-12-30T19:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 155.38510131835938,
+      "pm10": 261.5893859863281,
+      "temperature": 19.232898304020523,
+      "humidity": 61.656084039578616,
+      "wind": 12.906085387728716,
+      "direction": 175.82538538050818,
+      "rain": 0.0,
+      "boundary": 330.01179205945255
+    },
+    {
+      "hour": 21,
+      "timestamp": "2024-12-30T20:00:00+05:30",
+      "particle_band": "Very unhealthy",
+      "pm25": 172.77171325683594,
+      "pm10": 286.7176208496094,
+      "temperature": 14.89480510936019,
+      "humidity": 88.09369484116311,
+      "wind": 7.455565982368193,
+      "direction": 58.95304332142521,
+      "rain": 0.0,
+      "boundary": 283.42436394099883
+    },
+    {
+      "hour": 22,
+      "timestamp": "2024-12-30T21:00:00+05:30",
+      "particle_band": "Unhealthy",
+      "pm25": 114.93644714355469,
+      "pm10": 203.870361328125,
+      "temperature": 14.62534383194724,
+      "humidity": 74.12797217999758,
+      "wind": 12.210813181779754,
+      "direction": 347.9465737475755,
+      "rain": 1.9408196827702395,
+      "boundary": 236.83693582254512
+    },
+    {
+      "hour": 23,
+      "timestamp": "2024-12-30T22:00:00+05:30",
+      "particle_band": "Unhealthy",
+      "pm25": 121.48712158203125,
+      "pm10": 210.3760223388672,
+      "temperature": 12.215626587548961,
+      "humidity": 74.1940802253165,
+      "wind": 12.622444357077509,
+      "direction": 5.033050714991645,
+      "rain": 0.0,
+      "boundary": 193.4243639409989
+    },
+    {
+      "hour": 24,
+      "timestamp": "2024-12-30T23:00:00+05:30",
+      "particle_band": "Unhealthy",
+      "pm25": 106.02169799804688,
+      "pm10": 185.82034301757812,
+      "temperature": 10.713809247931515,
+      "humidity": 83.15407419134044,
+      "wind": 18.185399699282016,
+      "direction": 48.84838013041949,
+      "rain": 0.0,
+      "boundary": 156.14514332742027
+    }
+  ],
+  "corridors": {
+    "expressway": {
+      "path": [
+        "North Hub",
+        "Expressway",
+        "South Interchange",
+        "South Hub"
+      ],
+      "segments": [
+        {
+          "road": "highway",
+          "start": [
+            28.76,
+            77.21
+          ],
+          "end": [
+            28.71,
+            77.24
+          ],
+          "distance_km": 6.596363582687128,
+          "minutes": 5.285547742537763,
+          "free_flow_minutes": 5.074125832836252,
+          "speed_kmh": 74.88,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 883.6853073657359,
+          "pm10_exposure": 1573.2083836932663,
+          "pm25_dose_ug": 4.771900659774974,
+          "co2_kg": 0.9564727194896336,
+          "particle_band": "Very unhealthy",
+          "pm25": 167.18897461731183,
+          "pm10": 297.64339673487046,
+          "temperature": 12.14148144721298,
+          "humidity": 71.988299726842,
+          "wind": 10.447531245271769,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "highway",
+          "start": [
+            28.71,
+            77.24
+          ],
+          "end": [
+            28.61,
+            77.24
+          ],
+          "distance_km": 11.675467297678683,
+          "minutes": 9.355342385960483,
+          "free_flow_minutes": 8.981128690522064,
+          "speed_kmh": 74.88,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 1556.8885334460708,
+          "pm10_exposure": 2771.6994645918253,
+          "pm25_dose_ug": 8.407198080608783,
+          "co2_kg": 1.6929427581634091,
+          "particle_band": "Very unhealthy",
+          "pm25": 166.41705554063802,
+          "pm10": 296.26916367607254,
+          "temperature": 12.126475501427237,
+          "humidity": 72.01330963648492,
+          "wind": 10.609802577552678,
+          "rain": 0.0,
+          "direction": 58.52839021991388
+        },
+        {
+          "road": "highway",
+          "start": [
+            28.61,
+            77.24
+          ],
+          "end": [
+            28.56,
+            77.21
+          ],
+          "distance_km": 6.598412451690369,
+          "minutes": 5.287189464495489,
+          "free_flow_minutes": 5.075701885915668,
+          "speed_kmh": 74.88,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 874.9080618501368,
+          "pm10_exposure": 1557.5824180743093,
+          "pm25_dose_ug": 4.724503533990739,
+          "co2_kg": 0.9567698054951036,
+          "particle_band": "Very unhealthy",
+          "pm25": 165.47696422178845,
+          "pm10": 294.5955367277416,
+          "temperature": 12.10820032234358,
+          "humidity": 72.04376826829102,
+          "wind": 10.642359346719935,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        }
+      ],
+      "distance_km": 24.87024333205618,
+      "minutes": 19.928079592993736,
+      "free_flow_minutes": 19.130956409273985,
+      "pm25_exposure": 3315.4819026619434,
+      "pm10_exposure": 5902.490266359401,
+      "pm25_dose_ug": 17.903602274374496,
+      "co2_kg": 3.6061852831481462
+    },
+    "green belt": {
+      "path": [
+        "North Hub",
+        "Midtown",
+        "Forest Gate",
+        "Sanctuary",
+        "Park Avenue",
+        "South Hub"
+      ],
+      "segments": [
+        {
+          "road": "greenway",
+          "start": [
+            28.76,
+            77.21
+          ],
+          "end": [
+            28.728,
+            77.18
+          ],
+          "distance_km": 5.0666292156529025,
+          "minutes": 4.947880093411038,
+          "free_flow_minutes": 4.749964889674596,
+          "speed_kmh": 61.44,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 385.70547235163764,
+          "pm10_exposure": 730.0436242488165,
+          "pm25_dose_ug": 2.082809550698843,
+          "co2_kg": 0.734661236269671,
+          "particle_band": "Unhealthy",
+          "pm25": 77.95368219720432,
+          "pm10": 147.54674940910482,
+          "temperature": 12.059933236306785,
+          "humidity": 72.12421341168566,
+          "wind": 10.70521562098021,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "greenway",
+          "start": [
+            28.728,
+            77.18
+          ],
+          "end": [
+            28.69,
+            77.165
+          ],
+          "distance_km": 4.918624503363479,
+          "minutes": 4.803344241565897,
+          "free_flow_minutes": 4.611210471903262,
+          "speed_kmh": 61.44,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 368.05926803454497,
+          "pm10_exposure": 696.6437897187509,
+          "pm25_dose_ug": 1.9875200473865429,
+          "co2_kg": 0.7132005529877045,
+          "particle_band": "Unhealthy",
+          "pm25": 76.62562779688618,
+          "pm10": 145.03307584959683,
+          "temperature": 12.005952026302234,
+          "humidity": 72.21418209502659,
+          "wind": 11.015332546809177,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "greenway",
+          "start": [
+            28.69,
+            77.165
+          ],
+          "end": [
+            28.642,
+            77.16
+          ],
+          "distance_km": 5.8955640522632216,
+          "minutes": 5.757386769788303,
+          "free_flow_minutes": 5.52709129899677,
+          "speed_kmh": 61.44,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 388.4052157844963,
+          "pm10_exposure": 735.1535607717526,
+          "pm25_dose_ug": 2.0973881652362802,
+          "co2_kg": 0.8548567875781671,
+          "particle_band": "Unhealthy",
+          "pm25": 67.46206765587469,
+          "pm10": 127.6887570988711,
+          "temperature": 11.633482295963796,
+          "humidity": 72.83496497892398,
+          "wind": 12.520173997951826,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "greenway",
+          "start": [
+            28.642,
+            77.16
+          ],
+          "end": [
+            28.596,
+            77.18
+          ],
+          "distance_km": 6.022330374920666,
+          "minutes": 5.881182006758463,
+          "free_flow_minutes": 5.645934726488124,
+          "speed_kmh": 61.44,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 419.65142428719,
+          "pm10_exposure": 794.294788818796,
+          "pm25_dose_ug": 2.266117691150826,
+          "co2_kg": 0.8732379043634966,
+          "particle_band": "Unhealthy",
+          "pm25": 71.35494596238311,
+          "pm10": 135.05699839012263,
+          "temperature": 11.791715483802676,
+          "humidity": 72.57124299919252,
+          "wind": 11.932469447855167,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "greenway",
+          "start": [
+            28.596,
+            77.18
+          ],
+          "end": [
+            28.56,
+            77.21
+          ],
+          "distance_km": 5.456455780045697,
+          "minutes": 5.328570097700877,
+          "free_flow_minutes": 5.115427293792841,
+          "speed_kmh": 61.44,
+          "congestion_fraction": 0.04,
+          "pm25_exposure": 405.6297883036316,
+          "pm10_exposure": 767.7553521628331,
+          "pm25_dose_ug": 2.1904008568396107,
+          "co2_kg": 0.7911860881066262,
+          "particle_band": "Unhealthy",
+          "pm25": 76.12357177747349,
+          "pm10": 144.0828098506384,
+          "temperature": 11.98554503739314,
+          "humidity": 72.2481937432084,
+          "wind": 11.04245645794419,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        }
+      ],
+      "distance_km": 27.359603926245967,
+      "minutes": 26.718363209224577,
+      "free_flow_minutes": 25.649628680855592,
+      "pm25_exposure": 1967.4511687615004,
+      "pm10_exposure": 3723.891115720949,
+      "pm25_dose_ug": 10.624236311312103,
+      "co2_kg": 3.9671425693056652
+    },
+    "central arterial": {
+      "path": [
+        "North Hub",
+        "Radial",
+        "Civil Lines",
+        "CBD",
+        "South Hub"
+      ],
+      "segments": [
+        {
+          "road": "arterial",
+          "start": [
+            28.76,
+            77.21
+          ],
+          "end": [
+            28.72,
+            77.21
+          ],
+          "distance_km": 5.114966625650196,
+          "minutes": 8.08477338090126,
+          "free_flow_minutes": 5.901884568057919,
+          "speed_kmh": 37.96,
+          "congestion_fraction": 0.27,
+          "pm25_exposure": 1382.560719766905,
+          "pm10_exposure": 2498.7190726578315,
+          "pm25_dose_ug": 7.465827886741287,
+          "co2_kg": 0.7624740087274542,
+          "particle_band": "Very unhealthy",
+          "pm25": 171.00797445144747,
+          "pm10": 309.06482531230625,
+          "temperature": 12.077207034565784,
+          "humidity": 72.09542374792066,
+          "wind": 10.64745477484238,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "arterial",
+          "start": [
+            28.72,
+            77.21
+          ],
+          "end": [
+            28.668,
+            77.21
+          ],
+          "distance_km": 6.649456613345174,
+          "minutes": 10.510205395171507,
+          "free_flow_minutes": 7.6724499384752,
+          "speed_kmh": 37.96,
+          "congestion_fraction": 0.27,
+          "pm25_exposure": 1833.2566394121068,
+          "pm10_exposure": 3313.267377325705,
+          "pm25_dose_ug": 9.899585852825377,
+          "co2_kg": 0.9912162113456782,
+          "particle_band": "Very unhealthy",
+          "pm25": 174.4263380670299,
+          "pm10": 315.24287611428156,
+          "temperature": 12.140890465184452,
+          "humidity": 71.98928469688956,
+          "wind": 10.51603423800906,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "arterial",
+          "start": [
+            28.668,
+            77.21
+          ],
+          "end": [
+            28.61,
+            77.21
+          ],
+          "distance_km": 7.416701607191443,
+          "minutes": 11.722921402304705,
+          "free_flow_minutes": 8.557732623682433,
+          "speed_kmh": 37.96,
+          "congestion_fraction": 0.27,
+          "pm25_exposure": 2039.784935607712,
+          "pm10_exposure": 3686.528519038519,
+          "pm25_dose_ug": 11.014838652281645,
+          "co2_kg": 1.1055873126546085,
+          "particle_band": "Very unhealthy",
+          "pm25": 173.9997109599911,
+          "pm10": 314.4718276720472,
+          "temperature": 12.13294248748913,
+          "humidity": 72.00253132638176,
+          "wind": 10.651244142012693,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "arterial",
+          "start": [
+            28.61,
+            77.21
+          ],
+          "end": [
+            28.56,
+            77.21
+          ],
+          "distance_km": 6.393708282062542,
+          "minutes": 10.105966726126251,
+          "free_flow_minutes": 7.377355710072164,
+          "speed_kmh": 37.96,
+          "congestion_fraction": 0.27,
+          "pm25_exposure": 1744.8466670026799,
+          "pm10_exposure": 3153.4829417387937,
+          "pm25_dose_ug": 9.42217200181447,
+          "co2_kg": 0.9530925109092874,
+          "particle_band": "Very unhealthy",
+          "pm25": 172.65509716075448,
+          "pm10": 312.04169053776064,
+          "temperature": 12.107892601279762,
+          "humidity": 72.0442811367307,
+          "wind": 10.643859480666283,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        }
+      ],
+      "distance_km": 25.574833128249356,
+      "minutes": 40.423866904503726,
+      "free_flow_minutes": 29.509422840287716,
+      "pm25_exposure": 7000.448961789403,
+      "pm10_exposure": 12651.997910760849,
+      "pm25_dose_ug": 37.802424393662776,
+      "co2_kg": 3.8123700436370282
+    },
+    "neighborhood": {
+      "path": [
+        "North Hub",
+        "Radial",
+        "Market",
+        "Museum",
+        "CBD",
+        "South Hub"
+      ],
+      "segments": [
+        {
+          "road": "arterial",
+          "start": [
+            28.76,
+            77.21
+          ],
+          "end": [
+            28.72,
+            77.21
+          ],
+          "distance_km": 5.114966625650196,
+          "minutes": 8.08477338090126,
+          "free_flow_minutes": 5.901884568057919,
+          "speed_kmh": 37.96,
+          "congestion_fraction": 0.27,
+          "pm25_exposure": 1382.560719766905,
+          "pm10_exposure": 2498.7190726578315,
+          "pm25_dose_ug": 7.465827886741287,
+          "co2_kg": 0.7624740087274542,
+          "particle_band": "Very unhealthy",
+          "pm25": 171.00797445144747,
+          "pm10": 309.06482531230625,
+          "temperature": 12.077207034565784,
+          "humidity": 72.09542374792066,
+          "wind": 10.64745477484238,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "residential",
+          "start": [
+            28.72,
+            77.21
+          ],
+          "end": [
+            28.685,
+            77.226
+          ],
+          "distance_km": 4.612329391901127,
+          "minutes": 7.844097605274025,
+          "free_flow_minutes": 6.58904198843018,
+          "speed_kmh": 35.28,
+          "congestion_fraction": 0.16,
+          "pm25_exposure": 1106.0753021342596,
+          "pm10_exposure": 1959.463936782719,
+          "pm25_dose_ug": 5.9728066315250015,
+          "co2_kg": 0.7121920875681489,
+          "particle_band": "Very unhealthy",
+          "pm25": 141.00733542512057,
+          "pm10": 249.8010651302021,
+          "temperature": 12.209600723989514,
+          "humidity": 71.8747675988811,
+          "wind": 10.247989023897428,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "residential",
+          "start": [
+            28.685,
+            77.226
+          ],
+          "end": [
+            28.662,
+            77.225
+          ],
+          "distance_km": 2.8152777385151215,
+          "minutes": 4.787887310399867,
+          "free_flow_minutes": 4.021825340735887,
+          "speed_kmh": 35.28,
+          "congestion_fraction": 0.16,
+          "pm25_exposure": 656.5076613089898,
+          "pm10_exposure": 1163.033912857753,
+          "pm25_dose_ug": 3.545141371068545,
+          "co2_kg": 0.4347084432429892,
+          "particle_band": "Very unhealthy",
+          "pm25": 137.11844468080446,
+          "pm10": 242.91171396860227,
+          "temperature": 12.118085873118105,
+          "humidity": 72.02729235033347,
+          "wind": 10.625213274302808,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "residential",
+          "start": [
+            28.662,
+            77.225
+          ],
+          "end": [
+            28.61,
+            77.21
+          ],
+          "distance_km": 6.561029446019371,
+          "minutes": 11.158213343570358,
+          "free_flow_minutes": 9.372899208599101,
+          "speed_kmh": 35.28,
+          "congestion_fraction": 0.16,
+          "pm25_exposure": 1569.6706053664554,
+          "pm10_exposure": 2780.7446182991685,
+          "pm25_dose_ug": 8.47622126897886,
+          "co2_kg": 1.013091837274574,
+          "particle_band": "Very unhealthy",
+          "pm25": 140.67400909402213,
+          "pm10": 249.21056200287683,
+          "temperature": 12.201756762436577,
+          "humidity": 71.88784086813601,
+          "wind": 10.396138733727565,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        },
+        {
+          "road": "arterial",
+          "start": [
+            28.61,
+            77.21
+          ],
+          "end": [
+            28.56,
+            77.21
+          ],
+          "distance_km": 6.393708282062542,
+          "minutes": 10.105966726126251,
+          "free_flow_minutes": 7.377355710072164,
+          "speed_kmh": 37.96,
+          "congestion_fraction": 0.27,
+          "pm25_exposure": 1744.8466670026799,
+          "pm10_exposure": 3153.4829417387937,
+          "pm25_dose_ug": 9.42217200181447,
+          "co2_kg": 0.9530925109092874,
+          "particle_band": "Very unhealthy",
+          "pm25": 172.65509716075448,
+          "pm10": 312.04169053776064,
+          "temperature": 12.107892601279762,
+          "humidity": 72.0442811367307,
+          "wind": 10.643859480666283,
+          "rain": 0.0,
+          "direction": 58.528390219913874
+        }
+      ],
+      "distance_km": 25.49731148414836,
+      "minutes": 41.98093836627176,
+      "free_flow_minutes": 33.26300681589525,
+      "pm25_exposure": 6459.660955579289,
+      "pm10_exposure": 11555.444482336265,
+      "pm25_dose_ug": 34.882169160128164,
+      "co2_kg": 3.8755588877224536
+    }
+  },
+  "optimization": {
+    "fastest": {
+      "strategy": "fastest",
+      "route": {
+        "path": [
+          "North Hub",
+          "Expressway",
+          "South Interchange",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "highway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.71,
+              77.24
+            ],
+            "distance_km": 6.596363582687128,
+            "minutes": 5.285547742537763,
+            "free_flow_minutes": 5.074125832836252,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 883.6853073657359,
+            "pm10_exposure": 1573.2083836932663,
+            "pm25_dose_ug": 4.771900659774974,
+            "co2_kg": 0.9564727194896336,
+            "particle_band": "Very unhealthy",
+            "pm25": 167.18897461731183,
+            "pm10": 297.64339673487046,
+            "temperature": 12.14148144721298,
+            "humidity": 71.988299726842,
+            "wind": 10.447531245271769,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.71,
+              77.24
+            ],
+            "end": [
+              28.61,
+              77.24
+            ],
+            "distance_km": 11.675467297678683,
+            "minutes": 9.355342385960483,
+            "free_flow_minutes": 8.981128690522064,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 1556.8885334460708,
+            "pm10_exposure": 2771.6994645918253,
+            "pm25_dose_ug": 8.407198080608783,
+            "co2_kg": 1.6929427581634091,
+            "particle_band": "Very unhealthy",
+            "pm25": 166.41705554063802,
+            "pm10": 296.26916367607254,
+            "temperature": 12.126475501427237,
+            "humidity": 72.01330963648492,
+            "wind": 10.609802577552678,
+            "rain": 0.0,
+            "direction": 58.52839021991388
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.61,
+              77.24
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 6.598412451690369,
+            "minutes": 5.287189464495489,
+            "free_flow_minutes": 5.075701885915668,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 874.9080618501368,
+            "pm10_exposure": 1557.5824180743093,
+            "pm25_dose_ug": 4.724503533990739,
+            "co2_kg": 0.9567698054951036,
+            "particle_band": "Very unhealthy",
+            "pm25": 165.47696422178845,
+            "pm10": 294.5955367277416,
+            "temperature": 12.10820032234358,
+            "humidity": 72.04376826829102,
+            "wind": 10.642359346719935,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 24.87024333205618,
+        "minutes": 19.928079592993736,
+        "free_flow_minutes": 19.130956409273985,
+        "pm25_exposure": 3315.4819026619434,
+        "pm10_exposure": 5902.490266359401,
+        "pm25_dose_ug": 17.903602274374496,
+        "co2_kg": 3.6061852831481462
+      },
+      "fastest_minutes": 19.928079592993736,
+      "time_limit_minutes": null,
+      "extra_minutes": 0.0,
+      "exposure_saved_pct": 0.0
+    },
+    "cleanest": {
+      "strategy": "cleanest",
+      "route": {
+        "path": [
+          "North Hub",
+          "Midtown",
+          "Forest Gate",
+          "Sanctuary",
+          "Park Avenue",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "greenway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.728,
+              77.18
+            ],
+            "distance_km": 5.0666292156529025,
+            "minutes": 4.947880093411038,
+            "free_flow_minutes": 4.749964889674596,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 385.70547235163764,
+            "pm10_exposure": 730.0436242488165,
+            "pm25_dose_ug": 2.082809550698843,
+            "co2_kg": 0.734661236269671,
+            "particle_band": "Unhealthy",
+            "pm25": 77.95368219720432,
+            "pm10": 147.54674940910482,
+            "temperature": 12.059933236306785,
+            "humidity": 72.12421341168566,
+            "wind": 10.70521562098021,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.728,
+              77.18
+            ],
+            "end": [
+              28.69,
+              77.165
+            ],
+            "distance_km": 4.918624503363479,
+            "minutes": 4.803344241565897,
+            "free_flow_minutes": 4.611210471903262,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 368.05926803454497,
+            "pm10_exposure": 696.6437897187509,
+            "pm25_dose_ug": 1.9875200473865429,
+            "co2_kg": 0.7132005529877045,
+            "particle_band": "Unhealthy",
+            "pm25": 76.62562779688618,
+            "pm10": 145.03307584959683,
+            "temperature": 12.005952026302234,
+            "humidity": 72.21418209502659,
+            "wind": 11.015332546809177,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.69,
+              77.165
+            ],
+            "end": [
+              28.642,
+              77.16
+            ],
+            "distance_km": 5.8955640522632216,
+            "minutes": 5.757386769788303,
+            "free_flow_minutes": 5.52709129899677,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 388.4052157844963,
+            "pm10_exposure": 735.1535607717526,
+            "pm25_dose_ug": 2.0973881652362802,
+            "co2_kg": 0.8548567875781671,
+            "particle_band": "Unhealthy",
+            "pm25": 67.46206765587469,
+            "pm10": 127.6887570988711,
+            "temperature": 11.633482295963796,
+            "humidity": 72.83496497892398,
+            "wind": 12.520173997951826,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.642,
+              77.16
+            ],
+            "end": [
+              28.596,
+              77.18
+            ],
+            "distance_km": 6.022330374920666,
+            "minutes": 5.881182006758463,
+            "free_flow_minutes": 5.645934726488124,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 419.65142428719,
+            "pm10_exposure": 794.294788818796,
+            "pm25_dose_ug": 2.266117691150826,
+            "co2_kg": 0.8732379043634966,
+            "particle_band": "Unhealthy",
+            "pm25": 71.35494596238311,
+            "pm10": 135.05699839012263,
+            "temperature": 11.791715483802676,
+            "humidity": 72.57124299919252,
+            "wind": 11.932469447855167,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.596,
+              77.18
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 5.456455780045697,
+            "minutes": 5.328570097700877,
+            "free_flow_minutes": 5.115427293792841,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 405.6297883036316,
+            "pm10_exposure": 767.7553521628331,
+            "pm25_dose_ug": 2.1904008568396107,
+            "co2_kg": 0.7911860881066262,
+            "particle_band": "Unhealthy",
+            "pm25": 76.12357177747349,
+            "pm10": 144.0828098506384,
+            "temperature": 11.98554503739314,
+            "humidity": 72.2481937432084,
+            "wind": 11.04245645794419,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 27.359603926245967,
+        "minutes": 26.718363209224577,
+        "free_flow_minutes": 25.649628680855592,
+        "pm25_exposure": 1967.4511687615004,
+        "pm10_exposure": 3723.891115720949,
+        "pm25_dose_ug": 10.624236311312103,
+        "co2_kg": 3.9671425693056652
+      },
+      "fastest_minutes": 19.928079592993736,
+      "time_limit_minutes": null,
+      "extra_minutes": 6.790283616230841,
+      "exposure_saved_pct": 40.65866662756121
+    },
+    "constrained": {
+      "strategy": "constrained",
+      "route": {
+        "path": [
+          "North Hub",
+          "Midtown",
+          "Forest Gate",
+          "Sanctuary",
+          "Park Avenue",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "greenway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.728,
+              77.18
+            ],
+            "distance_km": 5.0666292156529025,
+            "minutes": 4.947880093411038,
+            "free_flow_minutes": 4.749964889674596,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 385.70547235163764,
+            "pm10_exposure": 730.0436242488165,
+            "pm25_dose_ug": 2.082809550698843,
+            "co2_kg": 0.734661236269671,
+            "particle_band": "Unhealthy",
+            "pm25": 77.95368219720432,
+            "pm10": 147.54674940910482,
+            "temperature": 12.059933236306785,
+            "humidity": 72.12421341168566,
+            "wind": 10.70521562098021,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.728,
+              77.18
+            ],
+            "end": [
+              28.69,
+              77.165
+            ],
+            "distance_km": 4.918624503363479,
+            "minutes": 4.803344241565897,
+            "free_flow_minutes": 4.611210471903262,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 368.05926803454497,
+            "pm10_exposure": 696.6437897187509,
+            "pm25_dose_ug": 1.9875200473865429,
+            "co2_kg": 0.7132005529877045,
+            "particle_band": "Unhealthy",
+            "pm25": 76.62562779688618,
+            "pm10": 145.03307584959683,
+            "temperature": 12.005952026302234,
+            "humidity": 72.21418209502659,
+            "wind": 11.015332546809177,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.69,
+              77.165
+            ],
+            "end": [
+              28.642,
+              77.16
+            ],
+            "distance_km": 5.8955640522632216,
+            "minutes": 5.757386769788303,
+            "free_flow_minutes": 5.52709129899677,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 388.4052157844963,
+            "pm10_exposure": 735.1535607717526,
+            "pm25_dose_ug": 2.0973881652362802,
+            "co2_kg": 0.8548567875781671,
+            "particle_band": "Unhealthy",
+            "pm25": 67.46206765587469,
+            "pm10": 127.6887570988711,
+            "temperature": 11.633482295963796,
+            "humidity": 72.83496497892398,
+            "wind": 12.520173997951826,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.642,
+              77.16
+            ],
+            "end": [
+              28.596,
+              77.18
+            ],
+            "distance_km": 6.022330374920666,
+            "minutes": 5.881182006758463,
+            "free_flow_minutes": 5.645934726488124,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 419.65142428719,
+            "pm10_exposure": 794.294788818796,
+            "pm25_dose_ug": 2.266117691150826,
+            "co2_kg": 0.8732379043634966,
+            "particle_band": "Unhealthy",
+            "pm25": 71.35494596238311,
+            "pm10": 135.05699839012263,
+            "temperature": 11.791715483802676,
+            "humidity": 72.57124299919252,
+            "wind": 11.932469447855167,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.596,
+              77.18
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 5.456455780045697,
+            "minutes": 5.328570097700877,
+            "free_flow_minutes": 5.115427293792841,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 405.6297883036316,
+            "pm10_exposure": 767.7553521628331,
+            "pm25_dose_ug": 2.1904008568396107,
+            "co2_kg": 0.7911860881066262,
+            "particle_band": "Unhealthy",
+            "pm25": 76.12357177747349,
+            "pm10": 144.0828098506384,
+            "temperature": 11.98554503739314,
+            "humidity": 72.2481937432084,
+            "wind": 11.04245645794419,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 27.359603926245967,
+        "minutes": 26.718363209224577,
+        "free_flow_minutes": 25.649628680855592,
+        "pm25_exposure": 1967.4511687615004,
+        "pm10_exposure": 3723.891115720949,
+        "pm25_dose_ug": 10.624236311312103,
+        "co2_kg": 3.9671425693056652
+      },
+      "fastest_minutes": 19.928079592993736,
+      "time_limit_minutes": 27.89931143019123,
+      "extra_minutes": 6.790283616230841,
+      "exposure_saved_pct": 40.65866662756121
+    },
+    "balanced": {
+      "strategy": "balanced",
+      "route": {
+        "path": [
+          "North Hub",
+          "Midtown",
+          "Forest Gate",
+          "Sanctuary",
+          "Park Avenue",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "greenway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.728,
+              77.18
+            ],
+            "distance_km": 5.0666292156529025,
+            "minutes": 4.947880093411038,
+            "free_flow_minutes": 4.749964889674596,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 385.70547235163764,
+            "pm10_exposure": 730.0436242488165,
+            "pm25_dose_ug": 2.082809550698843,
+            "co2_kg": 0.734661236269671,
+            "particle_band": "Unhealthy",
+            "pm25": 77.95368219720432,
+            "pm10": 147.54674940910482,
+            "temperature": 12.059933236306785,
+            "humidity": 72.12421341168566,
+            "wind": 10.70521562098021,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.728,
+              77.18
+            ],
+            "end": [
+              28.69,
+              77.165
+            ],
+            "distance_km": 4.918624503363479,
+            "minutes": 4.803344241565897,
+            "free_flow_minutes": 4.611210471903262,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 368.05926803454497,
+            "pm10_exposure": 696.6437897187509,
+            "pm25_dose_ug": 1.9875200473865429,
+            "co2_kg": 0.7132005529877045,
+            "particle_band": "Unhealthy",
+            "pm25": 76.62562779688618,
+            "pm10": 145.03307584959683,
+            "temperature": 12.005952026302234,
+            "humidity": 72.21418209502659,
+            "wind": 11.015332546809177,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.69,
+              77.165
+            ],
+            "end": [
+              28.642,
+              77.16
+            ],
+            "distance_km": 5.8955640522632216,
+            "minutes": 5.757386769788303,
+            "free_flow_minutes": 5.52709129899677,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 388.4052157844963,
+            "pm10_exposure": 735.1535607717526,
+            "pm25_dose_ug": 2.0973881652362802,
+            "co2_kg": 0.8548567875781671,
+            "particle_band": "Unhealthy",
+            "pm25": 67.46206765587469,
+            "pm10": 127.6887570988711,
+            "temperature": 11.633482295963796,
+            "humidity": 72.83496497892398,
+            "wind": 12.520173997951826,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.642,
+              77.16
+            ],
+            "end": [
+              28.596,
+              77.18
+            ],
+            "distance_km": 6.022330374920666,
+            "minutes": 5.881182006758463,
+            "free_flow_minutes": 5.645934726488124,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 419.65142428719,
+            "pm10_exposure": 794.294788818796,
+            "pm25_dose_ug": 2.266117691150826,
+            "co2_kg": 0.8732379043634966,
+            "particle_band": "Unhealthy",
+            "pm25": 71.35494596238311,
+            "pm10": 135.05699839012263,
+            "temperature": 11.791715483802676,
+            "humidity": 72.57124299919252,
+            "wind": 11.932469447855167,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "greenway",
+            "start": [
+              28.596,
+              77.18
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 5.456455780045697,
+            "minutes": 5.328570097700877,
+            "free_flow_minutes": 5.115427293792841,
+            "speed_kmh": 61.44,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 405.6297883036316,
+            "pm10_exposure": 767.7553521628331,
+            "pm25_dose_ug": 2.1904008568396107,
+            "co2_kg": 0.7911860881066262,
+            "particle_band": "Unhealthy",
+            "pm25": 76.12357177747349,
+            "pm10": 144.0828098506384,
+            "temperature": 11.98554503739314,
+            "humidity": 72.2481937432084,
+            "wind": 11.04245645794419,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 27.359603926245967,
+        "minutes": 26.718363209224577,
+        "free_flow_minutes": 25.649628680855592,
+        "pm25_exposure": 1967.4511687615004,
+        "pm10_exposure": 3723.891115720949,
+        "pm25_dose_ug": 10.624236311312103,
+        "co2_kg": 3.9671425693056652
+      },
+      "fastest_minutes": 19.928079592993736,
+      "time_limit_minutes": null,
+      "extra_minutes": 6.790283616230841,
+      "exposure_saved_pct": 40.65866662756121
+    },
+    "low_emission": {
+      "strategy": "low_emission",
+      "route": {
+        "path": [
+          "North Hub",
+          "Expressway",
+          "South Interchange",
+          "South Hub"
+        ],
+        "segments": [
+          {
+            "road": "highway",
+            "start": [
+              28.76,
+              77.21
+            ],
+            "end": [
+              28.71,
+              77.24
+            ],
+            "distance_km": 6.596363582687128,
+            "minutes": 5.285547742537763,
+            "free_flow_minutes": 5.074125832836252,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 883.6853073657359,
+            "pm10_exposure": 1573.2083836932663,
+            "pm25_dose_ug": 4.771900659774974,
+            "co2_kg": 0.9564727194896336,
+            "particle_band": "Very unhealthy",
+            "pm25": 167.18897461731183,
+            "pm10": 297.64339673487046,
+            "temperature": 12.14148144721298,
+            "humidity": 71.988299726842,
+            "wind": 10.447531245271769,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.71,
+              77.24
+            ],
+            "end": [
+              28.61,
+              77.24
+            ],
+            "distance_km": 11.675467297678683,
+            "minutes": 9.355342385960483,
+            "free_flow_minutes": 8.981128690522064,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 1556.8885334460708,
+            "pm10_exposure": 2771.6994645918253,
+            "pm25_dose_ug": 8.407198080608783,
+            "co2_kg": 1.6929427581634091,
+            "particle_band": "Very unhealthy",
+            "pm25": 166.41705554063802,
+            "pm10": 296.26916367607254,
+            "temperature": 12.126475501427237,
+            "humidity": 72.01330963648492,
+            "wind": 10.609802577552678,
+            "rain": 0.0,
+            "direction": 58.52839021991388
+          },
+          {
+            "road": "highway",
+            "start": [
+              28.61,
+              77.24
+            ],
+            "end": [
+              28.56,
+              77.21
+            ],
+            "distance_km": 6.598412451690369,
+            "minutes": 5.287189464495489,
+            "free_flow_minutes": 5.075701885915668,
+            "speed_kmh": 74.88,
+            "congestion_fraction": 0.04,
+            "pm25_exposure": 874.9080618501368,
+            "pm10_exposure": 1557.5824180743093,
+            "pm25_dose_ug": 4.724503533990739,
+            "co2_kg": 0.9567698054951036,
+            "particle_band": "Very unhealthy",
+            "pm25": 165.47696422178845,
+            "pm10": 294.5955367277416,
+            "temperature": 12.10820032234358,
+            "humidity": 72.04376826829102,
+            "wind": 10.642359346719935,
+            "rain": 0.0,
+            "direction": 58.528390219913874
+          }
+        ],
+        "distance_km": 24.87024333205618,
+        "minutes": 19.928079592993736,
+        "free_flow_minutes": 19.130956409273985,
+        "pm25_exposure": 3315.4819026619434,
+        "pm10_exposure": 5902.490266359401,
+        "pm25_dose_ug": 17.903602274374496,
+        "co2_kg": 3.6061852831481462
+      },
+      "fastest_minutes": 19.928079592993736,
+      "time_limit_minutes": null,
+      "extra_minutes": 0.0,
+      "exposure_saved_pct": 0.0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#132c28">
+<title>Recommendations · EcoRoute AI</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body data-page="recommend">
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="navwrap"><a href="index.html" class="brand"><span class="mark" aria-hidden="true">→</span>EcoRoute<span> AI</span></a><nav aria-label="Main navigation"><a href="index.html">Overview</a><a href="forecast.html">Forecast</a><a href="integration.html">Data integration</a><a href="optimizer.html">Route optimizer</a><a href="recommend.html" aria-current="page">Recommendations</a></nav></div></header>
+<main id="content">
+<section class="hero "><div class="hero-copy">
+<p class="eyebrow">OBJECTIVE 04 / RECOMMENDATIONS</p><h1>Set your priorities.</h1><p class="lead">Compare four route profiles and find the route that best reflects your priorities.</p></div></section>
+<div class="mode"><span></span> Delhi demo network · Simulated environmental and traffic data · India Standard Time</div>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+<form id="controls" class="controls card"><label>From<select name="origin" required></select></label><label>To<select name="destination" required></select></label><label>Forecast hour<select name="hour"><option value="1">+1 h</option><option value="2">+2 h</option><option value="3">+3 h</option><option value="4">+4 h</option><option value="5">+5 h</option><option value="6">+6 h</option><option value="7">+7 h</option><option value="8">+8 h</option><option value="9">+9 h</option><option value="10">+10 h</option><option value="11">+11 h</option><option value="12">+12 h</option><option value="13">+13 h</option><option value="14">+14 h</option><option value="15">+15 h</option><option value="16">+16 h</option><option value="17">+17 h</option><option value="18">+18 h</option><option value="19">+19 h</option><option value="20">+20 h</option><option value="21">+21 h</option><option value="22">+22 h</option><option value="23">+23 h</option><option value="24">+24 h</option></select></label><label>Vehicle<select name="vehicle"><option value="petrol">Petrol car</option><option value="diesel">Diesel SUV</option><option value="hybrid">Hybrid</option><option value="motorcycle">Motorcycle</option><option value="ev">Electric vehicle</option></select></label><label>Extra time allowed (%)<input type="number" name="time_detour_pct" min="0" max="300" step="1" value="40" required></label><label>Extra distance allowed (%)<input type="number" name="distance_detour_pct" min="0" max="300" step="1" value="15" required></label><fieldset class="weights"><legend>Priority weights</legend><label>Travel time <output>34</output><input type="range" name="minutes" value="34" min="0" max="100"></label><label>PM2.5 exposure <output>33</output><input type="range" name="pm25_exposure" value="33" min="0" max="100"></label><label>Tailpipe CO₂ <output>33</output><input type="range" name="co2_kg" value="33" min="0" max="100"></label></fieldset><button type="submit" class="primary">Update results <span aria-hidden="true">→</span></button></form><section id="preferred"></section><div id="profiles" class="profile-grid"></div><section class="card canvas-card"><h2>Selected route map</h2><p class="sub">Choose a route profile to highlight it. The fastest feasible route stays visible for comparison.</p><canvas id="map" role="img" aria-label="Selected route map"></canvas></section>
+</main>
+<footer><div><strong>EcoRoute AI</strong><span>Capstone project · Objectives 01–04</span></div><a href="/docs">API documentation →</a></footer>
+</body></html>
