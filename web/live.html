@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#132c28">
+<title>Live Delhi NCR routes · EcoRoute AI</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script defer src="live.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="navwrap"><a href="index.html" class="brand"><span class="mark" aria-hidden="true">→</span>EcoRoute<span> AI</span></a><nav aria-label="Main navigation"><a href="index.html">Overview</a><a href="live.html" aria-current="page">Live Delhi NCR</a><a href="forecast.html">Forecast</a><a href="integration.html">Data integration</a><a href="optimizer.html">Demo optimizer</a><a href="recommend.html">Recommendations</a></nav></div></header>
+<main id="content">
+<section class="hero">
+<h1>Live Delhi NCR routes</h1>
+<p class="lead">Compare real road alternatives for a trip departing now. Choose landmarks or enter the latitude and longitude of each endpoint.</p>
+</section>
+<div class="two-col live-layout">
+<form id="live-form" class="card controls live-controls">
+  <fieldset><legend>Start</legend>
+    <label>Landmark<select id="origin-place"></select></label>
+    <div class="live-fields">
+      <label>Latitude<input id="origin-lat" type="number" min="27" max="30.4" step="any" required></label>
+      <label>Longitude<input id="origin-lon" type="number" min="75.7" max="79.1" step="any" required></label>
+    </div>
+  </fieldset>
+  <fieldset><legend>Destination</legend>
+    <label>Landmark<select id="destination-place"></select></label>
+    <div class="live-fields">
+      <label>Latitude<input id="destination-lat" type="number" min="27" max="30.4" step="any" required></label>
+      <label>Longitude<input id="destination-lon" type="number" min="75.7" max="79.1" step="any" required></label>
+    </div>
+  </fieldset>
+  <div class="live-fields">
+    <label>Extra time allowed (%)<input id="time-limit" type="number" min="0" max="300" value="40" required></label>
+    <label>Extra distance allowed (%)<input id="distance-limit" type="number" min="0" max="300" value="15" required></label>
+  </div>
+  <label>Vehicle<select id="vehicle"><option value="petrol">Petrol car</option><option value="diesel">Diesel car</option><option value="hybrid">Hybrid car</option><option value="ev">Electric car</option><option value="motorcycle">Motorcycle</option></select></label>
+  <button class="primary" type="submit">Compare routes</button>
+</form>
+<section class="card canvas-card" aria-labelledby="map-heading">
+  <div class="section-head"><h2 id="map-heading">Route map</h2></div>
+  <div id="live-map" aria-label="Map of road alternatives in Delhi NCR"></div>
+  <p id="map-fallback" class="sub" hidden>The interactive map is unavailable. Route results are listed below.</p>
+</section>
+</div>
+<p id="live-status" class="status" role="status" aria-live="polite"></p>
+<section id="live-results" class="card pad" hidden aria-labelledby="results-heading">
+  <h2 id="results-heading">Route comparison</h2>
+  <p id="live-summary" class="sub"></p>
+  <div class="table-wrap" tabindex="0" aria-label="Route comparison table">
+    <table>
+      <thead><tr><th scope="col">Route</th><th scope="col">Time</th><th scope="col">Distance</th><th scope="col">PM2.5 exposure (µg·min/m³)</th><th scope="col">Mean PM2.5 (µg/m³)</th><th scope="col">Mean PBL height (m)</th><th scope="col">Mean AOD</th><th scope="col">AOD/PBL applied</th><th scope="col">Tailpipe CO₂ (kg)</th></tr></thead>
+      <tbody id="live-table"></tbody>
+    </table>
+  </div>
+  <p class="sub">AOD is aerosol optical depth from the satellite-assimilating CAMS forecast. PBL height describes the depth available for mixing near the surface. Pollution estimates represent regional conditions and may miss differences between nearby roads.</p>
+</section>
+</main>
+<footer><div><strong>EcoRoute AI</strong><span>Delhi NCR mobility planner</span></div><a href="/docs">API documentation →</a></footer>
+</body>
+</html>

@@ -8,12 +8,13 @@ from fastapi.responses import RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, model_validator
 
+import live_routing
 import recommendations
 
 import routing
 from forecast import ARTIFACTS, TARGETS, forecast
 
-api = FastAPI(title="EcoRoute AI", description="Synthetic-data Capstone for Objectives 01–04.")
+api = FastAPI(title="EcoRoute AI", description="Delhi NCR live road routing and capstone demonstrations.")
 P = "/api/v1"
 Hour = Annotated[int, Query(ge=1, le=24)]
 Vehicle = Literal["petrol", "diesel", "hybrid", "motorcycle", "ev"]
@@ -183,5 +184,15 @@ def recommendation_trip(request: RecommendationRequest):
     check_nodes(request.origin, request.destination)
     check_models()
     return {"mode": "synthetic_demo", **recommendations.recommend(**request.model_dump())}
+
+@api.post(P + "/live/routes", tags=["Delhi NCR live routing"])
+async def live_trip(request: live_routing.LiveTrip):
+    try:
+        return await live_routing.plan_trip(request)
+    except live_routing.NoRoadRoute as exc:
+        raise HTTPException(404, str(exc)) from exc
+    except live_routing.FeedUnavailable as exc:
+        raise HTTPException(503, str(exc)) from exc
+
 
 api.mount("/site", StaticFiles(directory=Path(__file__).parent / "web", html=True), name="website")

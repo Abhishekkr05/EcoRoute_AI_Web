@@ -113,3 +113,16 @@ footer strong { color:var(--ink); margin-right:15px; }
 @media (max-width:410px) {
   .stats,.link-grid,.profile-grid { grid-template-columns:1fr; }
 }
+
+.live-layout { grid-template-columns:minmax(280px,1fr) minmax(0,1.65fr); }
+.live-controls { display:grid; }
+.live-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:7px; }
+.live-controls label { min-width:0; }
+.live-controls fieldset { min-width:0; margin:0; padding:8px 12px 12px; border:1px solid var(--rule); border-radius:10px; }
+.live-controls legend { padding:0 5px; font-weight:750; }
+.live-controls button:disabled { cursor:wait; opacity:.65; }
+#live-map { height:440px; border-radius:10px; background:#e7eee4; }
+@media (max-width:750px) {
+  .live-layout { grid-template-columns:minmax(0,1fr); }
+  #live-map { height:340px; }
+}

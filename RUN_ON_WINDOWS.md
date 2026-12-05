@@ -1,5 +1,7 @@
 # Run EcoRoute AI in VS Code on Windows
 
+After starting the server, open [Live Delhi NCR](http://127.0.0.1:8000/site/live.html) for real road alternatives and hourly pollution forecasts. See the [live routing setup](README.md#live-delhi-ncr-routing) to enable traffic-aware ETAs.
+
 ## 1. Install the tools
 
 Install 64-bit Python **3.12** and Visual Studio Code. In VS Code, open **Extensions** and install **Python** by Microsoft. The project uses one FastAPI server for the website and API. It needs Python packages and has no separate frontend installation.
